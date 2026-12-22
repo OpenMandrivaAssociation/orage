@@ -3,13 +3,12 @@
 
 Summary:	Time-managing application for Xfce desktop environment
 Name:		orage
-Version:	4.20.3
-Release:	1.git.20261029
+Version:	4.20.4
+Release:	1
 License:	GPLv2+
 Group:		Graphical desktop/Xfce
 URL:		https://www.xfce.org
-#Source0:	http://archive.xfce.org/src/apps/orage/%{url_ver}/%{name}-%{version}.tar.bz2
-Source0:	orage-master.tar.bz2
+Source0:	http://archive.xfce.org/src/apps/orage/%{url_ver}/%{name}-%{version}.tar.bz2
 BuildRequires:	meson
 BuildRequires:	make
 BuildRequires:	chrpath
@@ -42,7 +41,7 @@ featuring:
   avoiding overloads in the main working file.
 
 %prep
-%autosetup -n orage-master -p1
+%autosetup -n orage-%{version} -p1
 
 %build
 %define Werror_cflags %nil
